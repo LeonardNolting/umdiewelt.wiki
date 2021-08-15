@@ -35,6 +35,7 @@ Beim Aktualisieren der `strecke`, `anzahlStrecken`, `anzahlFahrer` und `angefeue
 
 ## Beispiel
 Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentlich anders aus.
+
 `x` dient als Platzhalter für eine Zahl.
 ```json
 {
