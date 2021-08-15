@@ -1,0 +1,2 @@
+Typischer Ablauf eines Jahres:
+- 
