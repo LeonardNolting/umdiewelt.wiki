@@ -1,0 +1,23 @@
+- Grundgerüst: HTML5Boilerplate
+- VCS: git
+- Package Manager: npm
+- Bundler: Parcel
+- Server: /
+- Sprachen:
+  - JavaScript: TypeScript
+  - CSS: PostCSS
+  - HTML: /
+- CI/CD: GitHub Actions
+- Progress Tracking: GitHub Projects
+
+- Datenbank: Google Firebase - Realtime Database
+- Karte: Google Maps Platform - Maps - Maps JavaScript API
+- Autovervollständigung für Ortseingaben: Google Maps Platform - Places - Autocomplete 
+- Streckenberechnung: Google Maps Platform - Routes - Distance Matrix
+- Authentifizierung & Autorisierung: Google Firebase - Authentication
+- Aktion nach Ablaufen eines Countdowns & Setzen einer geplanten Aufgabe, um diese Aktion auszuführen: Google Firebase - Cloud Functions for Firebase
+- Ausführen einer Funktion nach Ablaufen eines Countdowns: Google Cloud Platform - Cloud Tasks
+- Senden von Nachrichten: Google Firebase - Cloud Messaging
+- Benachrichtigungen (auf der Website): awesome-notifications
+
+- Hosting: Server der Schule (CD s.o.)
