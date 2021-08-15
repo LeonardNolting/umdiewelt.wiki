@@ -3,7 +3,7 @@ Aufgrund der einfachen (serverless, client-side) Benutzung und Realtime-Kompatib
 
 Anders als konventionelle Datenbanken, ist diese nicht aus Tabellen, Spalten, Zeilen, usw. aufgebaut, sondern [ist letztendlich JSON](https://firebase.google.com/docs/database/web/structure-data#how_data_is_structured_its_a_json_tree).
 
-# Struktur
+# Struktur VERALTET
 Um den Code besser verstehen zu können, wird in diesem Abschnitt die Struktur der Datenbank erklärt.
 Dabei werden zur besseren Orientierung die Top-Level-Schlüssel in Klammern erwähnt.
 
@@ -31,70 +31,146 @@ Zur Query-Optimierung werden in den Sicherheitsregeln der Datenbank einige Felde
 
 Alle Längen werden in Metern gespeichert.
 
-Beim Aktualisieren der `strecke`-Schlüssel muss Gleichzeitigkeit beachtet werden, sodass diese Werte immer richtig bleiben. Dieses Problem kann entweder durch sog. [Transactions](https://firebase.google.com/docs/database/web/read-and-write?hl=en#save_data_as_transactions) oder durch [Atomic Server-side Increments](https://firebase.google.com/docs/database/web/read-and-write?hl=en#atomic_server-side_increments) gelöst werden.
+Beim Aktualisieren der `strecke`, `anzahlStrecken`, `anzahlFahrer` und `angefeuert`-Schlüssel muss Gleichzeitigkeit beachtet werden, sodass diese Werte immer richtig bleiben. Dieses Problem kann entweder durch sog. [Transactions](https://firebase.google.com/docs/database/web/read-and-write?hl=en#save_data_as_transactions) oder durch [Atomic Server-side Increments](https://firebase.google.com/docs/database/web/read-and-write?hl=en#atomic_server-side_increments) gelöst werden.
 
 ## Beispiel
 Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentlich anders aus.
+`x` dient als Platzhalter für eine Zahl.
 ```json
 {
-	"strecke": 10000000,
-	"schulen": {
-		"schuleEins": {
-			"name": "Gymnasium Höchstadt",
-			"strecke": 51000
-		}
+	"global": {
+		"strecke": x,
+		"anzahlStrecken": x,
+		"anzahlFahrer": x
 	},
-	"klassen": {
-		"klasseEins": {
-			"schule": "schuleEins",
-			"name": "9D",
-			"strecke": 456
-		}
-	},
-	"fahrer": {
-		"fahrerEins": {
-			"klasse": "klasseEins",
-			"name": "Leonard Nolting",
-			"strecke": 24
-		}
-	},
-	"strecken": {
-		"streckeEins": {
-			"fahrer": "fahrerEins",
-			"laenge": 24,
-			"zeitpunkt": 125480971
-		}
-	},
-
-	"routen": {
-		"streckeEins": {
-			"von": {
-				"lat": 49,
-				"lng": 11
+	"saisons": {
+		"aktiv": "2020",
+		"laufend": "2020",
+		"anzahl": x,
+		"anzahlHistorisch": x,
+		"liste": {
+			"2020": true,
+			"2021": true
+		},
+		"details": {
+			"2021": {
+				"zeit": {
+					"start": timestamp,
+					"ende": timestamp
+				},
+				"runden": x,
+				"strecke": x,
+				"anzahlStrecken": x,
+				"anzahlFahrer": x,
+				"schulen": {
+					"liste": {
+						"Gymnasium Höchstadt": true
+					},
+					"details": {
+						"Gymnasium Höchstadt": {
+							"strecke": x,
+							"anzahlStrecken": x,
+							"anzahlFahrer": x,
+							"potAnzahlFahrer": x,
+							"angefeuert": x
+						}
+					}
+				}
 			},
-			"zu": {
-				"lat": 49.5,
-				"lng": 11.5
+			"2020": {
+				"zeit": {
+					"start": x,
+					"ende": x
+				},
+				"runden": x,
+				"strecke": x,
+				"anzahlStrecken": x,
+				"anzahlFahrer": x,
+				"schulenDetails": {
+					"Gymnasium Höchstadt": {
+						"strecke": x,
+						"anzahlStrecken": x,
+						"anzahlFahrer": x,
+						"potFahrer": x,
+						"angefeuert": x
+					}
+				}
+			}
+		}
+	},
+	"schulen": {
+		"liste": {
+			"Gymnasium Höchstadt": true
+		},
+		"details": {
+			"Gymnasium Höchstadt": {
+				"saisons": {
+					"liste": {
+						"2020": true,
+						"2021": true
+					}
+				}
+			}
+		}
+	},
+	"aktuell": {
+		"klassen": {
+			"leer": false,
+			"liste": {
+				"Gymnasium Höchstadt": {
+					"9D": true,
+					"10C": true
+				}
+			},
+			"details": {
+				"Gymnasium Höchstadt": {
+					"9D": {
+						"strecke": x,
+						"anzahlStrecken": x,
+						"anzahlFahrer": x
+					},
+					"10C": {
+						"strecke": x
+					}
+				}
 			}
 		},
-		"streckeDrei": {
-			"von": {
-				"lat": 49,
-				"lng": 11
-			},
-			"zu": {
-				"lat": 49.5,
-				"lng": 11.5
+		"fahrer": {
+			"fahrerEins": {
+				"klasse": "klasseEins",
+				"name": "Leonard Nolting",
+				"strecke": x,
+				"anzahlStrecken": x
 			}
-		}
-	},
-
-	"orte": {
-		"fahrerEins": {
-			"Gymnasium Höchstadt a. d. Aisch": 5,
-			"Am Hopfengarten 5": 3,
-			"Eiffelturm": 1,
-			"Eisdiele Höchstadt": 1
+		},
+		"strecken": {
+			"streckeEins": {
+				"fahrer": "fahrerEins",
+				"strecke": x,
+				"zeitpunkt": x
+			}
+		},
+		"routen": {
+			"streckeEins": {
+				"von": {
+					"ort": "Am Hopfengarten 5",
+					"lat": x,
+					"lng": x
+				},
+				"zu": {
+					"ort": "Gymnasium Höchstadt a. d. Aisch",
+					"lat": x,
+					"lng": x
+				}
+			}
+		},
+		"orte": {
+			"fahrerEins": {
+				"Gymnasium Höchstadt a. d. Aisch": 5,
+				"Am Hopfengarten 5": 3,
+				"Eiffelturm": 1,
+				"Eisdiele Höchstadt": 1
+			}
 		}
 	}
 }
