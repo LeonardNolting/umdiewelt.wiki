@@ -55,8 +55,8 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 		"details": {
 			"2021": {
 				"zeit": {
-					"start": timestamp,
-					"ende": timestamp
+					"start": x,
+					"ende": x
 				},
 				"runden": x,
 				"strecke": x,
