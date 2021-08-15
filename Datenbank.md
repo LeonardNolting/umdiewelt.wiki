@@ -31,6 +31,9 @@ Hier werden Werte gespeichert, die sich über mehrere Saisons hinweg entwickeln/
 Saison, deren Startzeit in der Vergangenheit liegt und deren Endzeit entweder nicht gegeben ist oder in der Zukunft liegt
 #### aktiv
 Saison, die standardmäßig bei der Saisonauswahl ausgewählt wird
+#### details
+##### zeit
+Die Zeiten der Saison werden lediglich zur Anzeige der Countdowns genutzt und sollen nicht anderweitig Verwendung finden. Um den Status einer Saison zu erfahren siehe `global/saisons/laufend` & `global/saisons/aktiv`.
 ### Schulen
 ## Aktiv
 Hier werden Werte gespeichert, die nur für die aktuelle aktive Saison wichtig sind.
