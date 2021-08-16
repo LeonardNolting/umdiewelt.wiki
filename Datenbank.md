@@ -28,11 +28,11 @@ Die Datenbank ist unterteilt in zwei grobe "namespaces": "global" und "aktiv".
 Hier werden Werte gespeichert, die sich über mehrere Saisons hinweg entwickeln/verändern.
 ### Saisons
 #### laufend
-Saison, deren Startzeit in der Vergangenheit liegt und deren Endzeit entweder nicht gegeben ist oder in der Zukunft liegt
+Saison, deren Startzeit in der Vergangenheit liegt und deren Endzeit entweder nicht gegeben ist oder in der Zukunft liegt.
 #### aktiv
-Saison, die standardmäßig bei der Saisonauswahl ausgewählt wird
+Saison, die standardmäßig bei der Saisonauswahl ausgewählt wird.
 #### aktuell
-Saison, die zuletzt eingetragen wurde und deren Endzeit nicht in der Vergangenheit liegt
+Saison, die zuletzt eingetragen wurde und deren Endzeit nicht in der Vergangenheit liegt. Wie laufend, nur auch schon vor der Saisonstart passiert ist.
 #### details
 ##### zeit
 Die Zeiten der Saison werden lediglich zur Anzeige der Countdowns genutzt und sollen nicht anderweitig Verwendung finden. Um den Status einer Saison zu erfahren siehe `global/saisons/laufend` & `global/saisons/aktiv`.
