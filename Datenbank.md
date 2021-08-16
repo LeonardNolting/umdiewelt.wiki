@@ -31,6 +31,8 @@ Hier werden Werte gespeichert, die sich über mehrere Saisons hinweg entwickeln/
 Saison, deren Startzeit in der Vergangenheit liegt und deren Endzeit entweder nicht gegeben ist oder in der Zukunft liegt
 #### aktiv
 Saison, die standardmäßig bei der Saisonauswahl ausgewählt wird
+#### aktuell
+Saison, die zuletzt eingetragen wurde und deren Endzeit nicht in der Vergangenheit liegt
 #### details
 ##### zeit
 Die Zeiten der Saison werden lediglich zur Anzeige der Countdowns genutzt und sollen nicht anderweitig Verwendung finden. Um den Status einer Saison zu erfahren siehe `global/saisons/laufend` & `global/saisons/aktiv`.
