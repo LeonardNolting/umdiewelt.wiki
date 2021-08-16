@@ -157,6 +157,7 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 		},
 		"fahrer": {
 			"fahrerEins": {
+				"schule": "Gymnasium Höchstadt",
 				"klasse": "klasseEins",
 				"name": "Leonard Nolting",
 				"strecke": x,
