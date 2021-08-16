@@ -147,10 +147,14 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 					"9D": {
 						"strecke": x,
 						"anzahlStrecken": x,
-						"anzahlFahrer": x
+						"anzahlFahrer": x,
+
+						"email": "mueller@gy-ho.de"
 					},
 					"10C": {
-						"strecke": x
+						"strecke": x,
+
+						"email": "schmidt@gy-ho.de"
 					}
 				}
 			}
