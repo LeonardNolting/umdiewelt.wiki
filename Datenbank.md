@@ -63,7 +63,8 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 		"anzahlFahrer": x,
 		"saisons": {
 			"aktiv": "2020",
-			"laufend": "2020",
+			"laufend": "2021",
+			"aktuell": "2021",
 			"anzahl": x,
 			"anzahlHistorisch": x,
 			"liste": {
