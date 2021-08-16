@@ -37,8 +37,8 @@ Saison, die zuletzt eingetragen wurde und deren Endzeit nicht in der Vergangenhe
 ##### zeit
 Die Zeiten der Saison werden lediglich zur Anzeige der Countdowns genutzt und sollen nicht anderweitig Verwendung finden. Um den Status einer Saison zu erfahren siehe `global/saisons/laufend` & `global/saisons/aktiv`.
 ### Schulen
-## Aktiv
-Hier werden Werte gespeichert, die nur für die aktuelle aktive Saison wichtig sind.
+## Aktuell
+Hier werden Werte gespeichert, die nur für die aktuelle Saison wichtig sind.
 
 ## Anmerkungen
 (Zeitlich) Eindeutige Schlüssel werden über die JavaScript-API [generiert](https://firebase.google.com/docs/database/web/lists-of-data?hl=en#append_to_a_list_of_data), sodass von mehreren Orten aus gleichzeitig Listen-Einträge konfliktlos eingetragen werden können.
@@ -133,7 +133,7 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 			}
 		},
 	},
-	"aktiv": {
+	"aktuell": {
 		"klassen": {
 			"leer": false,
 			"liste": {
