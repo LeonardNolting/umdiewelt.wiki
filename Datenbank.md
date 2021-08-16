@@ -149,12 +149,14 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 						"anzahlStrecken": x,
 						"anzahlFahrer": x,
 
-						"email": "mueller@gy-ho.de"
+						"email": "mueller@gy-ho.de",
+						"uid": "XA-32A98fAga-"
 					},
 					"10C": {
 						"strecke": x,
 
-						"email": "schmidt@gy-ho.de"
+						"email": "schmidt@gy-ho.de",
+						"uid": "XA-32A98fAga-"
 					}
 				}
 			}
