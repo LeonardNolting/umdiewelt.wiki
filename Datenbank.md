@@ -23,8 +23,8 @@ Dann können ihm beispielsweise die drei am häufigsten benutzten Orte jeweils z
 Außerdem können die Koordinaten einer Strecke gespeichert werden, sofern diese bekannt sind (der Benutzer die Kilometeranzahl nicht direkt eingibt, sondern berechnen lässt). Da allerdings die [Antwort des Distance Matrix Service](https://developers.google.com/maps/documentation/javascript/distancematrix?hl=de#distance_matrix_responses) keine Koordinaten beinhaltet, sondern nur die angegebenen Adressen, wird dieses Feld (`routen`) momentan **nicht** benutzt.
 
 # Struktur NEU
-Die Datenbank ist unterteilt in zwei grobe "namespaces": "global" und "aktiv".
-## Global
+Die Datenbank ist unterteilt in zwei grobe "namespaces": "allgemein" und "spezifisch".
+## Allgemein
 Hier werden Werte gespeichert, die sich über mehrere Saisons hinweg entwickeln/verändern.
 ### Saisons
 #### laufend
@@ -37,8 +37,8 @@ Saison, die zuletzt eingetragen wurde und deren Endzeit nicht in der Vergangenhe
 ##### zeit
 Die Zeiten der Saison werden lediglich zur Anzeige der Countdowns genutzt und sollen nicht anderweitig Verwendung finden. Um den Status einer Saison zu erfahren siehe `global/saisons/laufend` & `global/saisons/aktiv`.
 ### Schulen
-## Aktuell
-Hier werden Werte gespeichert, die nur für die aktuelle Saison wichtig sind.
+## Spezifisch
+Hier werden Werte gespeichert, die entweder für die aktuelle Saison wichtig sind oder für die Aktive, falls keine Aktuelle vorhanden ist.
 
 ## Anmerkungen
 (Zeitlich) Eindeutige Schlüssel werden über die JavaScript-API [generiert](https://firebase.google.com/docs/database/web/lists-of-data?hl=en#append_to_a_list_of_data), sodass von mehreren Orten aus gleichzeitig Listen-Einträge konfliktlos eingetragen werden können.
