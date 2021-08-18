@@ -60,18 +60,21 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 `x` dient als Platzhalter für eine Zahl.
 ```json
 {
-	"global": {
+	"allgemein": {
 		"strecke": x,
 		"anzahlStrecken": x,
 		"anzahlFahrer": x,
 		"saisons": {
-			"aktiv": "2020",
+			"aktiv": "2021",
 			"laufend": "2021",
 			"aktuell": "2021",
 			"anzahl": x,
 			"anzahlHistorisch": x,
+			"zeit": {
+				"start": x,
+				"ende": x
+			},
 			"liste": {
-				"2020": true,
 				"2021": true
 			},
 			"details": {
@@ -98,25 +101,6 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 							}
 						}
 					}
-				},
-				"2020": {
-					"zeit": {
-						"start": x,
-						"ende": x
-					},
-					"runden": x,
-					"strecke": x,
-					"anzahlStrecken": x,
-					"anzahlFahrer": x,
-					"schulenDetails": {
-						"Gymnasium Höchstadt": {
-							"strecke": x,
-							"anzahlStrecken": x,
-							"anzahlFahrer": x,
-							"potFahrer": x,
-							"angefeuert": x
-						}
-					}
 				}
 			}
 		},
@@ -128,21 +112,19 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 				"Gymnasium Höchstadt": {
 					"saisons": {
 						"liste": {
-							"2020": true,
 							"2021": true
 						}
 					}
 				}
 			}
-		},
+		}
 	},
-	"aktuell": {
+	"spezifisch": {
 		"klassen": {
 			"leer": false,
 			"liste": {
 				"Gymnasium Höchstadt": {
-					"9D": true,
-					"10C": true
+					"9D": true
 				}
 			},
 			"details": {
@@ -151,13 +133,6 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 						"strecke": x,
 						"anzahlStrecken": x,
 						"anzahlFahrer": x,
-
-						"email": "mueller@gy-ho.de",
-						"uid": "XA-32A98fAga-"
-					},
-					"10C": {
-						"strecke": x,
-
 						"email": "schmidt@gy-ho.de",
 						"uid": "XA-32A98fAga-"
 					}
