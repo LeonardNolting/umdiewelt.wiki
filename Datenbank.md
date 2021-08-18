@@ -51,8 +51,9 @@ Alle Längen werden in Metern gespeichert.
 
 Beim Aktualisieren der `strecke`, `anzahlStrecken`, `anzahlFahrer` und `angefeuert`-Schlüssel muss Gleichzeitigkeit beachtet werden, sodass diese Werte immer richtig bleiben. Dieses Problem kann entweder durch sog. [Transactions](https://firebase.google.com/docs/database/web/read-and-write?hl=en#save_data_as_transactions) oder durch [Atomic Server-side Increments](https://firebase.google.com/docs/database/web/read-and-write?hl=en#atomic_server-side_increments) gelöst werden.
 
-Saisonstart und -ende werden allgemein gespeichert, damit die entsprechenden functions durch Setzen dieser getriggert werden können.
-Sobald Start bzw. Ende passiert sind, werden diese in der entsprechenden Saison gespeichert, zur evtl. späteren Auswertung.
+### Countdowns
+Countdowns werden allgemein gespeichert (allgemein/saisons/countdowns), damit die entsprechenden functions durch Setzen dieser getriggert werden können.
+Sobald Start bzw. Ende passiert sind, werden diese in der entsprechenden Saison gespeichert (allgemein/saisons/:saison/zeit), zur evtl. späteren Auswertung.
 
 ## Beispiel
 Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentlich anders aus.
@@ -70,7 +71,7 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 			"aktuell": "2021",
 			"anzahl": x,
 			"anzahlHistorisch": x,
-			"zeit": {
+			"countdowns": {
 				"start": x,
 				"ende": x
 			},
