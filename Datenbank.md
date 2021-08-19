@@ -134,6 +134,7 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 						"strecke": x,
 						"anzahlStrecken": x,
 						"anzahlFahrer": x,
+						"potAnzahlFahrer": x,
 						"email": "schmidt@gy-ho.de",
 						"uid": "XA-32A98fAga-"
 					}
