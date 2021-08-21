@@ -138,7 +138,7 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 						"email": "schmidt@gy-ho.de",
 						"uid": "XA-32A98fAga-",
 						"fahrer": {
-							"fahrerEins": true
+							"fahrerEins": "Leonard Nolting"
 						}
 					}
 				}
