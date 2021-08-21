@@ -136,7 +136,10 @@ Die hier benutzten Schlüssel dienen nur zur Veranschaulichung und sehen eigentl
 						"anzahlFahrer": x,
 						"potAnzahlFahrer": x,
 						"email": "schmidt@gy-ho.de",
-						"uid": "XA-32A98fAga-"
+						"uid": "XA-32A98fAga-",
+						"fahrer": {
+							"fahrerEins": true
+						}
 					}
 				}
 			}
