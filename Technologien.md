@@ -11,7 +11,7 @@
 - Progress Tracking: GitHub Projects
 
 - Datenbank: Google Firebase - Realtime Database
-- Karte: Google Maps Platform - Maps - Maps JavaScript API
+- Erde: THREE & gsap
 - Autovervollständigung für Ortseingaben: Google Maps Platform - Places - Autocomplete 
 - Streckenberechnung: Google Maps Platform - Routes - Distance Matrix
 - Authentifizierung & Autorisierung: Google Firebase - Authentication
