@@ -5,8 +5,8 @@
 - Server: /
 - Sprachen:
   - JavaScript: TypeScript
-  - CSS: PostCSS
-  - HTML: /
+  - CSS: PostCSS & SASS
+  - HTML: PostHTML
 - CI/CD: GitHub Actions
 - Progress Tracking: GitHub Projects
 
