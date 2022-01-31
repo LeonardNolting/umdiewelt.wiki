@@ -7,6 +7,7 @@ Typischer Ablauf eines Jahres:
 ## Das geht nicht
 - die Anzahl der Runden während der Saison verändern
 - mehrere "Saisons" pro Jahr starten (nächste Saison kann erst am 1.1. gestartet werden)
+- nach Eintragen einer Saison weitere Schulen der Saison hinzufügen
 
 # Anleitung für Admins
 
