@@ -1,6 +1,13 @@
 Typischer Ablauf eines Jahres:
 - 
 
+# Was geht und was nicht
+## Das geht
+- mehrere Runden beim Erstellen der Saison festlegen
+## Das geht nicht
+- die Anzahl der Runden während der Saison verändern
+- mehrere "Saisons" pro Jahr starten (nächste Saison kann erst am 1.1. gestartet werden)
+
 # Anleitung für Admins
 
 # Bedienungshinweise
