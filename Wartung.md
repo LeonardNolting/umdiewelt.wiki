@@ -1,4 +1,5 @@
 ## Saisons erstellen
+(0. evtl. backup erstellen in Firebase->Datenbank->in JSON exportieren)
 1. in Google Cloud->Um Die Welt->Functions fast alle Functions löschen (NICHT die ext-..., die ist für E-Mails da)
 2. warten, bis alle gelöscht wurden (evtl. Seite neu laden), dauert ein paar Minuten höchstens
 3. in Firebase->Datenbank /spezifisch komplett löschen
