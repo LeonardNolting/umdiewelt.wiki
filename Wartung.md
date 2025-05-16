@@ -1,3 +1,4 @@
+`firebase` CLI funktioniert zuletzt auf Node `v22.14.0` auf mac (nicht auf windows?)
 ## Saisons erstellen
 (0. evtl. backup erstellen in Firebase->Datenbank->in JSON exportieren)
 1. in Firebase->Datenbank spezifisch/klassen/ komplett löschen (damit firebase accounts gelöscht werden - es müssen nur der account unter leonard.nolting@gymhoes.de und der unter hip@gy-ho.de bleiben)
